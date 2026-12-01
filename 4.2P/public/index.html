@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Lost and Found</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/scripts.js" defer></script>
+</head>
+<body>
+  <nav class="teal darken-4">
+    <div class="nav-wrapper container">Campus Lost and Found</div>
+  </nav>
+  <main class="container">
+    <h1>Found Items</h1>
+
+    <label for="category-filter">Show category</label>
+    <select id="category-filter" class="browser-default">
+      <option value="">All categories</option>
+      <option>Electronics</option>
+      <option>Bags</option>
+      <option>Bottles</option>
+      <option>Cards and keys</option>
+      <option>Clothing</option>
+      <option>Other</option>
+    </select>
+
+    <p id="status" role="status">Loading found items...</p>
+    <div class="row" id="card-section"></div>
+
+    <h2>Hand in a found item</h2>
+    <form id="item-form">
+      <label for="name">Item name</label>
+      <input id="name" name="name" required>
+
+      <label for="category">Category</label>
+      <select id="category" name="category" class="browser-default" required>
+        <option value="">Choose a category</option>
+        <option>Electronics</option>
+        <option>Bags</option>
+        <option>Bottles</option>
+        <option>Cards and keys</option>
+        <option>Clothing</option>
+        <option>Other</option>
+      </select>
+
+      <label for="description">Description</label>
+      <input id="description" name="description">
+
+      <label for="foundLocation">Where you found it</label>
+      <input id="foundLocation" name="foundLocation" required>
+
+      <label for="dateFound">Date found</label>
+      <input id="dateFound" name="dateFound" type="date" required>
+
+      <label for="collectionDesk">Desk you handed it in to</label>
+      <input id="collectionDesk" name="collectionDesk" required>
+
+      <button class="btn teal darken-3" type="submit">Save item</button>
+      <p id="form-message" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

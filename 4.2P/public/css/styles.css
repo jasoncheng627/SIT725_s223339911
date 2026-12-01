@@ -1,0 +1,14 @@
+body { background: #f4f7f6; color: #17342f; }
+h1 { font-size: 2.5rem; }
+nav .nav-wrapper { font-weight: 600; }
+.card .card-content p + p { margin-top: 0.6rem; }
+.card .card-image img { display: block; width: 100%; height: auto; }
+h2 { font-size: 1.8rem; margin-top: 2.5rem; }
+.card .card-title { font-size: 1.4rem; margin: 0 0 0.6rem; }
+#item-form { max-width: 520px; margin-bottom: 3rem; }
+#item-form label { display: block; margin-top: 1rem; color: #17342f; font-size: 0.95rem; }
+#item-form .btn { margin-top: 1.5rem; }
+#category-filter { max-width: 280px; margin-bottom: 1rem; }
+#card-section { display: flex; flex-wrap: wrap; }
+#card-section::before, #card-section::after { display: none; }
+#card-section > .col { margin-left: 0; }
